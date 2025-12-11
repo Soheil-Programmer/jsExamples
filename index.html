@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p id="demo"></p>
+
+    <script>
+
+        const para = document.querySelector("#demo");
+
+        const jobs = {
+            title: "developer",
+            rules: "Programming..."
+        };
+
+        const cities = [
+            { cityname: "London", cityinfo: "is capital...", citydesc: "goldendege bridge..." },
+            { cityname: "Paris", cityinfo: "is....", citydesc: "is...." }
+        ];
+
+        cities[1].cityname = "Tokyo";
+        console.log(cities[1].cityname);
+
+    </script>
+</body>
+
+</html>
